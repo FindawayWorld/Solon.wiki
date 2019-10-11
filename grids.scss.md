@@ -18,7 +18,7 @@ Assign responsive-friendly `margin` or `padding` values to an element or a subse
 
 Spacing utilities that apply to all breakpoints, from `xs` to `xl`, have no breakpoint abbreviation in them. This is because those classes are applied from `min-width: 0` and up, and thus are not bound by a media query. The remaining breakpoints, however, do include a breakpoint abbreviation.
 
-The classes are named using the format `{property}{sides}-{size}` for `xs` and `{property}{sides}-{breakpoint}-{size}` for `sm`, `md`, `lg`, and `xl`.
+The classes are named using the format `{property}{sides}-{breakpoint}-{size}` for `xs`, `sm`, `md`, `lg`, and `xl`.
 
 Where _property_ is one of:
 
@@ -44,3 +44,63 @@ Where _size_ is one of:
 - `4` - (by default) for classes that set the `margin` or `padding` to `$spacer * 1.5`
 - `5` - (by default) for classes that set the `margin` or `padding` to `$spacer * 3`
 - `auto` - for classes that set the `margin` to auto
+
+## Grids
+
+<small>Based on [Flexbox Grid](flexboxgrid.com).</small>
+
+* * *
+
+### Simple Syntax
+
+All you need to remember is `.row` and `.col-{breakpoint}-{column count}`.
+
+```html
+<div class="row">
+    <div class="col-xs-12"></div>
+</div>
+```
+
+### Responsive
+
+Responsive modifiers enable specifying different column sizes, offsets, alignment and distribution at `xs`, `sm`, `md`, `lg`, and `xl` viewport widths.
+
+### Fluid
+
+Percent based widths allow fluid resizing of columns and rows.
+
+### Offsets
+
+Offset a column. `.col-{breakpoint}-offset-{column count 1-12}`
+
+### Auto Widths
+
+Add any number of auto sizing columns to a row. Let the grid figure it out. `.col-{breakpoint}`
+
+### Alignment
+
+Add classes to align elements to the start or end of a row as well as the top, bottom, or center of a column.
+
+- `.start-{breakpoint}`
+- `.center-{breakpoint}`
+- `.end-{breakpoint}`
+- `.top-{breakpoint}`
+- `.middle-{breakpoint}`
+- `.bottom-{breakpoint}`
+
+### Distribution
+
+Add classes to distribute the contents of a row or column.
+
+- `.around-{breakpoint}`
+- `.between-{breakpoint}`
+
+### Reordering
+
+Add classes to reorder columns.
+
+- `.first-{breakpoint}`
+- `.last-{breakpoint}`
+
+### Reversing
+Use `.row.reverse` to reverse the order of the columns.
