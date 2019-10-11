@@ -1,3 +1,7 @@
+## Dependencies
+- [scss/_settings.scss#Breakpoints](settings.scss#breakpoints)
+- [scss/_functions.scss#rem](scss/_functions.scss#rem)
+
 ## Spacing Utils
 
 <small>Based on [Bootstrap Spacing Utils](https://getbootstrap.com/docs/4.3/utilities/spacing/).</small>
