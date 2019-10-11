@@ -6,3 +6,4 @@ Each doc is named for the file it represents. In the document you will find an o
 ## SCSS
 - [scss/_functions.scss](functions.scss)
 - [scss/_settings.scss](settings.scss)
+- [scss/layout/_grids.scss](grids.scss)
