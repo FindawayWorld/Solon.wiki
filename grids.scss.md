@@ -1,6 +1,6 @@
 ## Dependencies
 - [scss/_settings.scss#Breakpoints](settings.scss#breakpoints)
-- [scss/_functions.scss#rem](scss/_functions.scss#rem)
+- [scss/_functions.scss#rem](functions.scss#rem)
 
 ## Spacing Utils
 
