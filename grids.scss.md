@@ -51,7 +51,7 @@ Where _size_ is one of:
 
 * * *
 
-### Simple Syntax
+### Basic Syntax
 
 All you need to remember is `.row` and `.col-{breakpoint}-{column count}`.
 
