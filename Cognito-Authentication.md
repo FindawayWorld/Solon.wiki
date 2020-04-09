@@ -2,7 +2,7 @@ Many applications require authentication, for future projects we have chosen AWS
 
 ## Setup
 
-This project uses the [Authentacation](https://aws-amplify.github.io/docs/js/authentication) API from the AWS `amplify-js` library.
+This project uses the [Authentication](https://aws-amplify.github.io/docs/js/authentication) API from the AWS `amplify-js` library.
 
 **You do not need to setup or use the Amplify CLI toolchain. We only use the JS API.**
 
