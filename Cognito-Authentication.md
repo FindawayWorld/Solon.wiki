@@ -77,7 +77,7 @@ const MyComponent = () => {
 
 #### AuthContext
 
-This is the "auth" React Context instnace. This can be used with `useContext` to gain access to the context state and dispatch function in a component.
+This is the "auth" React Context instance. This can be used with `useContext` to gain access to the context state and dispatch function in a component.
 
 ```js
 import { AuthContext } from 'path/to/context/AuthContext.jsx';
