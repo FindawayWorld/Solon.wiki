@@ -2,30 +2,94 @@ Many applications require authentication, for future projects we have chosen AWS
 
 ## Setup
 
-To setup Cognito authentication you need to use the [aws-amplify](https://github.com/aws-amplify/amplify-js) library. This provides manythings, one being an `Auth` tool-set to interact with Cognito. Before you can start doing any interactions with Cognito you need to setup `Amplify`.
+This project uses the [Authentacation](https://aws-amplify.github.io/docs/js/authentication) API from the AWS `amplify-js` library.
+
+**You do not need to setup or use the Amplify CLI toolchain. We only use the JS API.**
 
 ### src/index.js
 
-Gateway setups Amplify using two environment variables
+Before you can start doing any interactions with Cognito you need to configure `Amplify`.
+
+Gateway sets up Amplify using two environment variables. These should be set appropriatly for each environment (development, stage, or production) in a `.env.{environment}` file. You can override locally if necessary in a `.env.local` file.
 
 -   `REACT_APP_USER_POOL_ID` - this is the User Pool ID from Cognito
 -   `REACT_APP_USER_POOL_WEB_CLIENT_ID` - the User Pool web client ID
+-   `REACT_APP_AWS_REGION` - the AWS region to use
 
 ```js
 Amplify.configure({
     Auth: {
-        authenticationFlowType: 'USER_SRP_AUTH',
         userPoolId: process.env.REACT_APP_USER_POOL_ID,
         userPoolWebClientId: process.env.REACT_APP_USER_POOL_WEB_CLIENT_ID,
-        region: 'us-east-1',
-        mandatorySignin: false,
-    },
+        region: process.env.REACT_APP_AWS_REGION
+    }
 });
 ```
 
-#### AuthProvider
+## Auth Context
 
-To utilize the stored session information from Cognito, the application implements a [React Context Provider](https://reactjs.org/docs/context.html). The details of the context provider are covered in the AuthContext documentation. Gateway adds the context provider to the application by wrapping `App`, and passing a new `AppWrapper` component to `ReactDOM.render`, this also implements a [React-Router](https://reacttraining.com/react-router/) `Router` component.
+Gateway utilizes a [React Context Provider](https://reactjs.org/docs/context.html) to store and manage session data. The core of this functionallity is found in `src/context/AuthContext.jsx`.
+
+### context/AuthContext.jsx
+
+`AuthContext.jsx` provides multiple exported modules.
+
+Any of these can be imported using the ES6 module import pattern
+
+```js
+import { appActions, AuthContext, passwordSchema } from 'path/to/context/AuthContext.jsx'
+```
+
+#### passwordSchema
+
+This is a [password-validator](https://github.com/tarunbatra/password-validator) schema to handle validating passwords against defined password requirements.
+
+```js
+import { passwordShema } from 'path/to/context/AuthContext.jsx';
+
+passwordSchema.validate('my password');
+// true or false
+
+// Return a list of failed validations
+// this can be useful when wanting to display
+// individual validation errors
+let valid = passwordSchema.validate('password', { list: true });
+// ['min', 'digits', 'symbols', 'uppercase']
+```
+
+#### appActions
+
+This is an object of "app action" names, to be used when using `dispatch` to trigger updates to the `AuthContext`.
+
+```js
+import { AuthContext, appActions } from 'path/to/context/AuthContext.jsx';
+
+const MyComponent = () => {
+    const { state, dispatch } = useContext(AuthContext);
+
+    // Do Something
+    dispatch({
+        type: appActions.PERSIST_LOGIN_START,
+        //... additional event data
+    });
+};
+```
+
+#### AuthContext
+
+This is the "auth" React Context instnace. This can be used with `useContext` to gain access to the context state and dispatch function in a component.
+
+```js
+import { AuthContext } from 'path/to/context/AuthContext.jsx';
+
+const MyComponent = () => {
+    const { state, dispatch } = useContext(AuthContext);
+};
+```
+
+### AuthProvider
+
+This is a functional component that is used to provide context to the entire application.
 
 ```js
 const AppWrapper = () => (
