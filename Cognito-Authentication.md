@@ -37,7 +37,7 @@ Gateway utilizes a [React Context Provider](https://reactjs.org/docs/context.htm
 Any of these can be imported using the ES6 module import pattern
 
 ```js
-import { appActions, AuthContext, passwordSchema } from 'path/to/context/AuthContext.jsx'
+import { appActions, AuthContext, passwordSchema } from 'path/to/context/AuthContext.jsx';
 ```
 
 #### passwordSchema
@@ -69,7 +69,7 @@ const MyComponent = () => {
 
     // Do Something
     dispatch({
-        type: appActions.PERSIST_LOGIN_START,
+        type: appActions.PERSIST_LOGIN_START
         //... additional event data
     });
 };
