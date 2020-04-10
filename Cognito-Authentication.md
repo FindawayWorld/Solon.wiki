@@ -2,7 +2,7 @@ Many applications require authentication, for future projects we have chosen AWS
 
 ## Setup
 
-This project uses the [Authentacation](https://aws-amplify.github.io/docs/js/authentication) API from the AWS `amplify-js` library.
+This project uses the [Authentication](https://aws-amplify.github.io/docs/js/authentication) API from the AWS `amplify-js` library.
 
 **You do not need to setup or use the Amplify CLI toolchain. We only use the JS API.**
 
@@ -77,7 +77,7 @@ const MyComponent = () => {
 
 #### AuthContext
 
-This is the "auth" React Context instnace. This can be used with `useContext` to gain access to the context state and dispatch function in a component.
+This is the "auth" React Context instance. This can be used with `useContext` to gain access to the context state and dispatch function in a component.
 
 ```js
 import { AuthContext } from 'path/to/context/AuthContext.jsx';
