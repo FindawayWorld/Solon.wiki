@@ -1,18 +1,18 @@
 # Contact Widget
 
-### Component
+### COMPONENT
 [/src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
 Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. In the default component, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
 
 [MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD. The query string will be the ID of the form you want to find in MrContact after the POST request, and you will add it to the endpoint.
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
-#### Component props example: 
+#### PROPS EXAMPLE: 
 ````
 <ContactWidget id="93617eea-1737-4846-a0eb-71bc3087bf80"/>
 ````
 
-#### Api Example
+#### API EXAMPLE
 OnSubmit method is taking the values from the form and posting the data to the corresponding form with the matching id we attached to the base URL. 
 ````
 axios({       
@@ -43,7 +43,7 @@ To better understand mrContact checkout the [MrContact README](https://github.co
 
 Styles for the component ContactWidget and the Success Modal are in _contact-widget.scss.
 
-#### Utils
+#### UTILS
 [/src/utils/fiftyStatesAbbrev.js](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/utils/fiftyStatesAbbrev.js)
 
 ContactWidget select state options are importing fiftyStates' array abbreviations as it's values. 
