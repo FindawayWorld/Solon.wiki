@@ -1,6 +1,6 @@
 # Contact Widget
 
-### COMPONENT
+## COMPONENT
 [/src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
 Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. Currently, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
@@ -10,12 +10,12 @@ To sum up [MrContact](https://github.com/FindawayWorld/MrContact"), it receives 
 [MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD.
 
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
-#### Props example: 
+### Props example: 
 ````
 <ContactWidget id="93617eea-1737-4846-a0eb-71bc3087bf80"/>
 ````
 
-#### API Example
+### API Example
 **Request**
 
 OnSubmit method is taking the values from the form and posting the data to the corresponding form with the matching id we attached to the base URL. 
