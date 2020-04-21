@@ -7,12 +7,12 @@ Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjus
 
 [MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD. The query string will be the ID of the form you want to find in MrContact after the POST request, and you will add it to the endpoint.
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
-#### PROPS EXAMPLE: 
+#### Props example: 
 ````
 <ContactWidget id="93617eea-1737-4846-a0eb-71bc3087bf80"/>
 ````
 
-#### API EXAMPLE
+#### API Example
 OnSubmit method is taking the values from the form and posting the data to the corresponding form with the matching id we attached to the base URL. 
 ````
 axios({       
