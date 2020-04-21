@@ -5,7 +5,10 @@
 
 Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. Currently, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
 
-[MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD. The query string will be the ID of the form you want to find in MrContact after the POST request, and you will add it to the endpoint.
+To sum up [MrContact](https://github.com/FindawayWorld/MrContact"), it receives a request, parses the query string, takes the query string value and then searches for the object with the matching value in either the [forms.dev.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.dev.json) or [forms.prod.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.prod.json) (depending on the NODE_ENV). Once the object is found then the data is sent to the email value within the found object.
+
+[MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD.
+
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
 #### Props example: 
 ````
@@ -13,6 +16,8 @@ Pass the ID you wish to correspond with as ContactWidget's id prop.
 ````
 
 #### API Example
+**Request**
+
 OnSubmit method is taking the values from the form and posting the data to the corresponding form with the matching id we attached to the base URL. 
 ````
 axios({       
@@ -31,8 +36,7 @@ axios({
            location: `${values.city}, ${values.state},
     })
 ````
-
-MrContact gets the request and checks the [forms.dev.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.dev.json) or [forms.prod.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.prod.json) (depending on the NODE_ENV) for the object with the matching ID, once the object is found then the data is sent to the email value in that object.
+**Response**
 
 Once MrContact sends back a 200 response a modal will pop up with a 'request successful' and Contact Widget will be hidden from view. 
 
