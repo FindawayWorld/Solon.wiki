@@ -5,7 +5,7 @@
 
 Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. In the default component, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
 
-[MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD. The query string will be the ID of the form you want to find in the POST request, and you will add it to the endpoint.
+[MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD. The query string will be the ID of the form you want to find in MrContact after the POST request, and you will add it to the endpoint.
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
 ##### Component props example: 
 ````
