@@ -34,7 +34,7 @@ axios({
 
 MrContact gets the request and checks the forms.dev.json or forms.prod.json (depending on the NODE_ENV) for the object with the matching ID, once the object is found then the data is sent to the email value in that object.
 
-Once MrContact sends back a 200 response a modal with Success Message will appear on the Gateway App Page and Contact Widget will be hidden from view. 
+Once MrContact sends back a 200 response a modal with a 'request successful' will appear on the Gateway App Page and Contact Widget will be hidden from view. 
 
 To better understand mrContact checkout the [MrContact README](https://github.com/FindawayWorld/MrContact")
 
