@@ -1,7 +1,7 @@
 # Contact Widget
 
 ### Component
-/src/components/ContactWidget
+[/src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
 Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. In the default component, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
 
@@ -39,11 +39,11 @@ Once MrContact sends back a 200 response a modal will pop up with a 'request suc
 To better understand mrContact checkout the [MrContact README](https://github.com/FindawayWorld/MrContact")
 
 #### SCSS
-/src/scss/mods/_contact-widget.scss
+[/src/scss/mods/_contact-widget.scss](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/scss/mods/_contact-widget.scss)
 
 Styles for the component ContactWidget and the Success Modal are in _contact-widget.scss.
 
 #### Utils
-/src/utils/fiftyStatesAbbrev.js
+[/src/utils/fiftyStatesAbbrev.js](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/utils/fiftyStatesAbbrev.js)
 
 ContactWidget select state options are importing fiftyStates' array abbreviations as it's values. 
