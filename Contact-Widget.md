@@ -3,9 +3,9 @@
 ## COMPONENT
 [src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
-Contact Widget is using [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. Currently, there are 5 inputs, 2 selects, and a textarea to get the values necessary for the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
+Contact Widget uses [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. Currently, there are 5 inputs, 2 selects, and a textarea to get the values we wish to send to the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
 
-To sum up [MrContact](https://github.com/FindawayWorld/MrContact"), it receives a request, parses the query string, takes the query string value and then searches for the object with the matching value in either the [forms.dev.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.dev.json) or [forms.prod.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.prod.json) (depending on the NODE_ENV). Once the object is found then the data is sent to the email value within the found object.
+To sum up [MrContact](https://github.com/FindawayWorld/MrContact"), it receives a request, parses the query string, takes the query string value and then searches for the object with the matching value in either the [forms.dev.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.dev.json) or [forms.prod.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.prod.json) (depending on the NODE_ENV we use either the dev or the prod endpoint). Once the object is found then the data is sent to the email address within the found object.
 
 [MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD.
 
