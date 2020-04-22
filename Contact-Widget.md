@@ -1,4 +1,4 @@
-## COMPONENT
+## Component
 [src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
 Contact Widget uses [Formik](https://jaredpalmer.com/formik/). You can adjust the Contact Widget form to fit your needs. Currently, there are 5 inputs, 2 selects, and a textarea to get the values we wish to send to the corresponding form we are posting to in [MrContact](https://github.com/FindawayWorld/MrContact"). 
