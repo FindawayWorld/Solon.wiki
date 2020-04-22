@@ -1,5 +1,3 @@
-# Contact Widget
-
 ## COMPONENT
 [src/components/ContactWidget](https://github.com/FindawayWorld/gateway/blob/contactPopup/src/components/ContactWidget.jsx)
 
