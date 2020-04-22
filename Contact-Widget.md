@@ -7,8 +7,6 @@ Contact Widget uses [Formik](https://jaredpalmer.com/formik/). You can adjust th
 
 To sum up [MrContact](https://github.com/FindawayWorld/MrContact"), it receives a request, parses the query string, takes the query string value and then searches for the object with the matching value in either the [forms.dev.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.dev.json) or [forms.prod.json](https://github.com/FindawayWorld/MrContact/blob/master/forms.prod.json) (depending on the NODE_ENV we use either the dev or the prod endpoint). Once the object is found then the data is sent to the email address within the found object.
 
-[MrContact](https://github.com/FindawayWorld/MrContact") has 2 possible endpoints - DEV & PROD.
-
 Pass the ID you wish to correspond with as ContactWidget's id prop. 
 ### Props example: 
 ````
